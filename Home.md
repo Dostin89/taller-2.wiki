@@ -80,8 +80,11 @@ git commit -a -m "segundo commit"
 13.  Ejecutar el comando
 
 git push
+![image](https://github.com/user-attachments/assets/5006134c-29cc-4400-adc2-0a6611ac4ca7)
+
 
 14.  Verificar que el repositorio en su cuenta de github esté actualizado.
+![image](https://github.com/user-attachments/assets/a2f51766-e8b5-4bd6-8198-573d9626f7ca)
 
 15.  Crear un proyecto con el IDE de programación Netbeans, llamado proyecto02, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
 
