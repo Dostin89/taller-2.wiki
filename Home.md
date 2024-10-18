@@ -1,8 +1,7 @@
 1.    Clonar (git clone) el repositorio en sus máquinas personales; usar git-bash
 
 
-![Captura de pantalla 2024-10-17 201215](https://github.com/user-attachments/assets/16f8b36c-91df-43ff-846f-1059d4c13b2a)
-
+![image](https://github.com/user-attachments/assets/1ca35693-4fd4-4b84-9a8f-1f124535b9d9)
 
 2.    Crear un proyecto con el IDE de programación Netbeans, llamado proyecto01, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
 
