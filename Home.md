@@ -20,26 +20,34 @@ System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado
 
 
 4.    Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
-![image](https://github.com/user-attachments/assets/1b0181c6-97aa-4b2b-9135-157ff1635cc5)
+![image](https://github.com/user-attachments/assets/f24a52ac-c888-4194-a1da-112207d08ec0)
 
 
 5.    Ejecutar el comando
 
 git status
+![image](https://github.com/user-attachments/assets/961c89ad-82ce-4230-bf6d-6815b71885d6)
+
 
 Analizar la salida en consola
 
 6.    Ejecutar el comando
 
 git add .
+![image](https://github.com/user-attachments/assets/f001e36c-3d43-4afb-a1ad-59510608ee01)
+
 
 7.    Ejecutar el comando
 
 git commit -a -m "primer commit"
+![image](https://github.com/user-attachments/assets/a1d0406d-680a-4623-813d-dc75426f8c70)
+
 
 8.    Ejecutar el comando
 
 git push
+![image](https://github.com/user-attachments/assets/be06b54a-6967-49a4-a885-e68906472cf8)
+
 
 Es posible que deba usar el proceso de autenticación con el token (creado previamente)
 
