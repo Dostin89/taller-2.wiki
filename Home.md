@@ -5,7 +5,7 @@
 
 2.    Crear un proyecto con el IDE de programación Netbeans, llamado proyecto01, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
 
-![image](https://github.com/user-attachments/assets/b1391523-c93e-442f-b688-a69449530a32)
+![image](https://github.com/user-attachments/assets/1fb518a6-8315-4b33-a71b-16f152314136)
 
 
 3.    En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente dicha información al ejecutar el programa:
@@ -16,8 +16,12 @@ Manejado desde GitHub
 Recuerde usar la sentencia
 
 System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
+![image](https://github.com/user-attachments/assets/27998d25-e9e2-4049-a695-2e2f1521f8e8)
+
 
 4.    Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
+![image](https://github.com/user-attachments/assets/1b0181c6-97aa-4b2b-9135-157ff1635cc5)
+
 
 5.    Ejecutar el comando
 
